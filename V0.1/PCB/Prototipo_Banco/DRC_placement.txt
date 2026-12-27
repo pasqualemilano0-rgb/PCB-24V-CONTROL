@@ -1,0 +1,82 @@
+** Drc report for LTS_LED_Banco.kicad_pcb **
+** Created on 2026-12-27T23:06:05 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 16 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.9625 mm, 28.0000 mm): Pad 2 [/LAMP_POS] of R1 on F.Cu
+    @(42.5250 mm, 36.0950 mm): Pad 1 [/LAMP_POS] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(67.0000 mm, 25.0000 mm): PTH pad 1 [/LAMP_POS] of J2
+    @(47.9625 mm, 28.0000 mm): Pad 2 [/LAMP_POS] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5250 mm, 37.3650 mm): Pad 2 [/GND_LAB] of U1 on F.Cu
+    @(42.5250 mm, 38.6350 mm): Pad 3 [/GND_LAB] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5250 mm, 37.3650 mm): Pad 2 [/GND_LAB] of U1 on F.Cu
+    @(47.4750 mm, 37.3650 mm): Pad 7 [/GND_LAB] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5250 mm, 37.3650 mm): Pad 2 [/GND_LAB] of U1 on F.Cu
+    @(36.0800 mm, 25.0000 mm): PTH pad 2 [/GND_LAB] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.5250 mm, 39.9050 mm): Pad 4 [/GND_LAB] of U1 on F.Cu
+    @(42.5250 mm, 38.6350 mm): Pad 3 [/GND_LAB] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.0000 mm, 37.0500 mm): Pad 2 [/GND_LAB] of C1 on F.Cu
+    @(53.0000 mm, 42.0500 mm): Pad 2 [/GND_LAB] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.0000 mm, 37.0500 mm): Pad 2 [/GND_LAB] of C1 on F.Cu
+    @(47.4750 mm, 37.3650 mm): Pad 7 [/GND_LAB] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.0000 mm, 37.0500 mm): Pad 2 [/GND_LAB] of C1 on F.Cu
+    @(61.9200 mm, 25.0000 mm): PTH pad 2 [/GND_LAB] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.0000 mm, 42.0500 mm): Pad 2 [/GND_LAB] of C2 on F.Cu
+    @(61.0000 mm, 43.5400 mm): PTH pad 2 [/GND_LAB] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.4750 mm, 39.9050 mm): Pad 5 [/I_MON] of U1 on F.Cu
+    @(61.0000 mm, 46.0800 mm): PTH pad 3 [/I_MON] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.0000 mm, 38.9500 mm): Pad 1 [/VLOGIC_3V3] of C1 on F.Cu
+    @(47.4750 mm, 38.6350 mm): Pad 6 [/VLOGIC_3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.0000 mm, 43.9500 mm): Pad 1 [/VLOGIC_3V3] of C2 on F.Cu
+    @(53.0000 mm, 38.9500 mm): Pad 1 [/VLOGIC_3V3] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.0000 mm, 41.0000 mm): PTH pad 1 [/VLOGIC_3V3] of J3
+    @(53.0000 mm, 38.9500 mm): Pad 1 [/VLOGIC_3V3] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.0375 mm, 28.0000 mm): Pad 1 [/LAB_24V] of R1 on F.Cu
+    @(31.0000 mm, 25.0000 mm): PTH pad 1 [/LAB_24V] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.4750 mm, 36.0950 mm): Pad 8 [/LAB_24V] of U1 on F.Cu
+    @(42.0375 mm, 28.0000 mm): Pad 1 [/LAB_24V] of R1 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,21 @@
+LTS LED CONTROL 24V - BOX MECCANICO V0.1
+INTERNO PER PCB OBIETTIVO 80 x 50 mm - PROTOTIPO MECCANICO, NON PER USO STRADALE
+
+File:
+- LTS_LED_Box_Base.stl (mm): base aperta con due alette e asole Ø5,5 mm larghezza.
+- LTS_LED_Box_Coperchio.stl (mm): coperchio con 4 fori passanti Ø3,5 mm.
+- LTS_LED_Control_Box.scad: modello parametrico modificabile in OpenSCAD.
+
+Dimensioni geometriche nominali:
+- Corpo (senza orecchie): 108 x 78 mm, altezza base 27 mm, coperchio 4 mm.
+- Ingombro con orecchie: 131 x 78 x 31 mm da chiuso.
+- Cavità interna: 90 x 60 mm, angoli arrotondati.
+- Supporti PCB: centri a 70 x 40 mm; altezza 5 mm sopra fondo; fori pilota 2,6 mm.
+- Viti coperchio: quattro centri 99 x 69 mm; base con fori ciechi pilota 2,6 mm profondità 8 mm.
+- Sede guarnizione a circuito chiuso sulla flangia superiore: larghezza nominale 3,2 mm, profondità 1,8 mm; cordone candidato 2,4 mm. Compressione, materiale, planarità e tolleranze da verificare.
+- Pareti senza fori per connettori: ritagli da definire dopo scelta del connettore stagno reale.
+- Progetto base e coperchio in unico pezzo ciascuno, mesh verificata: nessun bordo non-manifold, volumi positivi.
+
+Stampare separatamente base con fondo sul piatto, coperchio piatto. Controllare unità mm e tolleranze. Le sedi sono pilota: dimensioni e tipo di viti/inserto dipendono dal materiale, non sono pre-filettate. L'altezza utile va verificata sui componenti della PCB effettiva.
+
+IMPORTANTE: STL per verifiche di forma e ingombro, non equivalente a un contenitore IP67/IP69K. Una stampa 3D non dimostra tenuta all'acqua, resistenza UV, vibrazioni, sicurezza termica o meccanica automotive. Non chiudere né installare su strada circuiti di potenza in questo box. Per il modulo definitivo resta prevista una soluzione dissipante in alluminio, con connettori e guarnizione verificati e prove di temperatura/tenuta.
