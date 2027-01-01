@@ -3071,7 +3071,7 @@
 		)
 		(uuid "3962bc19-8c3c-5ac4-92b7-cebc2ce3436a")
 	)
-	(text "B. Finestra hardware sulla corrente del SOLO fanale. R4 non montata = TH_LO a 3.3 V = compensazione sempre inibita (profilo OFF di fabbrica)"
+	(text "B. Finestra hardware sulla corrente del SOLO fanale. R4 assente: TH_LO = 3.3 V. OFF da verificare su U2. NON ABILITARE."
 		(exclude_from_sim no)
 		(at 20 72 0)
 		(effects
