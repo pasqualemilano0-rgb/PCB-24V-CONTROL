@@ -13,7 +13,7 @@ s.sym('Device:R', 'R1', '0R05 1%', 125, 34, two('CH_IN', 'LAMP'), rot=90, ref_at
 conn('J2', 'FANALE', 170, 34, 'LAMP', G)
 s.sym('Amplifier_Current:INA240A2D', 'U1', 'INA240A2EDRQ1 (2.5 V/A)', 215, 38, {'1': 'LAMP', '2': G, '3': G, '4': G, '5': 'I_RAW', '6': V, '7': G, '8': 'CH_IN'}, ref_at=(6, -9))
 R('R2', '1k', 265, 38, 'I_RAW', 'I_LAMP'); C('C1', '10nF', 290, 38, 'I_LAMP', G); C('C2', '100nF', 315, 38, V, G); C('C3', '100nF', 340, 38, V, G); C('C4', '100nF', 365, 38, V, G)
-s.text(20, 72, 'B. Finestra hardware sulla corrente del SOLO fanale. R4 non montata = TH_LO a 3.3 V = compensazione sempre inibita (profilo OFF di fabbrica)')
+s.text(20, 72, 'B. Finestra hardware sulla corrente del SOLO fanale. R4 assente: TH_LO = 3.3 V. OFF da verificare su U2. NON ABILITARE.')
 R('R3', '27k', 40, 92, V, 'TH_LO'); R('R4', 'PROFILO (sim 6.04k)', 65, 92, 'TH_LO', G, dnp=True)
 R('R5', '27k', 115, 92, V, 'TH_HI'); R('R6', 'PROFILO (sim 10.2k)', 140, 92, 'TH_HI', G)
 s.sym('Comparator:LM2903', 'U2', 'LM2903B-Q1', 200, 92, {'1': 'INH_N', '2': 'TH_LO', '3': 'I_LAMP'}, unit=1, ref_at=(0, -9))
