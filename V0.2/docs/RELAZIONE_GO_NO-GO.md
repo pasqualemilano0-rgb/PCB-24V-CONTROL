@@ -50,7 +50,17 @@ PCB 80×50 mm, 2 strati, fori 70×40 mm. Quattro strati non sono necessari. Risp
 ## 4. Compensazione controllata (`Compensazione_Studio`)
 Percorso luce solo rame e shunt: se l'elettronica si guasta la lampada resta alimentata, e se lo shunt si apre il trattore vede il guasto. L'impulso è un ramo **in parallelo**, comandato solo se la corrente del **solo fanale** è nella finestra del profilo.
 
-Senza R4 montata la compensazione è sempre inibita: è lo stato di fabbrica.
+**Blocco hardware aperto. Non abilitare la compensazione.** Con R4 assente, R3 porta TH_LO a 3,3 V. Per LM2903B-Q1 a 3,3 V il limite superiore di modo comune vale 1,8 V a 25 °C e 1,3 V sull’intero intervallo termico [S8]. Il superamento su un ingresso da solo non dimostra un falso impulso. Occorre verificare la coppia di ingressi anche quando I_LAMP sale o satura. La simulazione usa R4 da 6,04 kΩ e una finestra ideale. Non prova lo stato OFF con R4 assente. Il PDF storico dello schema riporta ancora la vecchia indicazione, superata da questa revisione.
+
+Per chiudere il punto, prevedere un’interruzione fisica del ramo di compensazione per il profilo OFF e verificare assenza di corrente aggiuntiva con comandi attivi, alimentazione in salita e discesa, fanale aperto e sensore saturo. Mantenere separato il percorso del fanale. Registrare corrente di ramo, I_LAMP, TH_LO, TH_HI e INH_N. Nessuna di queste prove è stata eseguita.
+
+Verifica CAD con KiCad 10 e librerie standard configurate, dalla radice del repository:
+
+```bash
+bash V0.2/tools/check_pcb.sh V0.2/Banco_1CH LTS_LED_Banco
+```
+
+Il comando aggiorna DRC.rpt e restituisce un codice diverso da zero anche per difformità schema/PCB. Il superamento del controllo CAD non convalida la diagnostica.
 
 Risultati ngspice (modelli comportamentali, lampada ipotizzata a 0,3 A costanti):
 
@@ -113,3 +123,5 @@ Per 7 ingressi, 7 uscite e masse servono almeno 16 contatti. Candidato: TE AMPSE
 - [S5] Aspöck LCG1-V2: https://aspoeck.com/aspoeck/products/product-informations/product-information-lcg1---v2_.pdf
 - [S6] TI INA240-Q1: https://www.ti.com/lit/ds/symlink/ina240-q1.pdf
 - [S7] TI, load dump (letto solo come estratto di ricerca): https://ti.com/document-viewer/lit/html/SNOAAA1
+
+- [S8] Texas Instruments, LM2903B-Q1, §2.9, VCM: https://www.ti.com/lit/ds/symlink/lm2903b-q1.pdf
