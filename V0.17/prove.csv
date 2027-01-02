@@ -1,0 +1,14 @@
+caso,ms,esito,riavvio
+normale,36,FINE,VERIFICA
+rimbalzo,36,FINE,VERIFICA
+incollato,0,BLOCCO,BLOCCO
+saldato_in_uso,72,BLOCCO,BLOCCO
+mancata_presa,30,BLOCCO,BLOCCO
+caduta,19,BLOCCO,BLOCCO
+filo_aperto,18,BLOCCO,BLOCCO
+corto,18,BLOCCO,BLOCCO
+richiesta_fissa,31,BLOCCO,BLOCCO
+corrente_residua,31,BLOCCO,BLOCCO
+ritardo,15,BLOCCO,BLOCCO
+termico,18,BLOCCO,BLOCCO
+watchdog,18,BLOCCO,BLOCCO
